@@ -1,0 +1,5 @@
+.venv/
+gt_viz/
+__pycache__/
+.pytest_cache/
+*.pyc
